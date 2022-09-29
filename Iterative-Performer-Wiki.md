@@ -1,5 +1,5 @@
 # Introduction to Iterative Performer 
-The Iterative Performer is a speed-focused re-design of the Dynamic Performer. 
+The Iterative Performer is a speed-focused performer
 
 # Problems it solves 
 - Comes with pre-built Utilities to handle cleaning up QueueItem SpecificContent.
