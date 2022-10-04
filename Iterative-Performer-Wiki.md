@@ -21,7 +21,7 @@ For all of the log messages sent out by the performer. There are log fields pres
 At the end of a performers run. You will see a message encapsulated in between "======" logs for the job. These are a quick breakdown for all metrics the performer keeps track of. Such as number of transactions, average time per transaction, total performer run time. 
 * You will see this message even if there is an exception. So if an exception occurs, it will print the run analytics before re-throwing your error. Scroll to find it and you will. 
 
-## Exited due to transaction 
+## Exited due to transaction error
 This is the message you see when an exception occurs. You can click the "I" next to it and see all the data about the queue item that failed.
 
 ## Clean Dictionary
